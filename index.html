@@ -1,130 +1,83 @@
 <!DOCTYPE html>
-<HTML LANG="pt">
-<HEAD>
-<TITLE>Música e Matemática 2027</TITLE>
-<META HTTP-EQUIV="content-type" CONTENT="text/html; charset=utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<STYLE>
-@import url('https://fonts.googleapis.com/css?family=Open+Sans');
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Música e Matemática 2027</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css?family=Open+Sans');
 
-body {
-	background-color: white ;
-	color: black ;
-	font-family: 'Open Sans', sans-serif ;
-	padding: 0px 12px ;
-	margin: 24px auto ;
-	max-width: 60em ;
-}
+    body {
+      background-color: white;
+      color: black;
+      font-family: 'Open Sans', sans-serif;
+      padding: 0px 12px;
+      margin: 24px auto;
+      max-width: 60em;
+    }
 
-table {
-	border: none ;
-	border-spacing: 0 ;
-	border-collapse: collapse ;
-}
+    table { border: none; border-spacing: 0; border-collapse: collapse; }
+    a { text-decoration: none; }
+    a:hover { color: red; }
+    h2 { text-transform: lowercase; }
+    ul.plain { list-style-type: none; padding: 0; }
+    p.footer { color: gray; font-size: x-small; text-transform: lowercase; }
+    :target { border-left: solid #ccc 14px; margin-left: -20px; padding-left: 6px; }
+  </style>
+</head>
+<body>
 
-a {
-	text-decoration: none ;
-}
+<p>
+<a href="https://impa.br/programas/escola-de-verao/"><img src="verao2027.jpg" alt="Verão 2027" style="border-radius: 24px; max-width: 100%; height: auto;"></a>
+</p>
 
-a:hover {
-	color: red ;
-}
+<h1>Música e Matemática:<br>Uma abordagem prática visando a visualização do som</h1>
 
-h2 {
-	text-transform: lowercase ;
-}
+<h2>Professores</h2>
+<ul class="plain">
+  <li><a href="https://sergiokrakowski.com">Sergio Krakowski</a></li>
+</ul>
 
-ul.plain {
-	list-style-type: none ;
-	padding: 0 ;
+<h2>Horário e local</h2>
+<ul class="plain">
+  <li>Quartas e Sextas de Janeiro e Fevereiro das 17:30h às 19h</li>
+</ul>
 
-}
+<h2>Programa</h2>
+<ul class="plain">
+  <li>Introdução</li>
+  <li>O curso visa apresentar o ferramental matemático que permite que possamos lidar com o sinal sonoro de forma ampla, desde o processo de digitalização até a modelagem de objetos musicais complexos. Nosso objetivo é poder abordar de forma prática diversos temas do universo musical com o intuito de criar visualizações gráficas em tempo real dos elementos apresentados. Pretendemos abordar inicialmente as questões inerentes ao ritmo e lidar com questões harmônicas e melódicas à posteriori.</li>
+  <li>Processamento de Sinal:</li>
+  <li>Apresentaremos em linhas gerais a identidade de Euler, os sinais sinusoidais, a série de Fourier e a transformada de Fourier. Isso nos permitirá apresentar o Teorema de Nyquist que é fundamental para que possamos lidar com o sinal sonoro de forma digital. Iremos usar como referência o livro Mathematics of the Discrete Fourier Transform de Julius O. Smith III disponível de forma gratuíta online em <a href="https://ccrma.stanford.edu/%7Ejos/mdft/mdft.html">CCRMA</a></li>
+  <li>Ritmo:</li>
+  <li>Nosso foco será em apresentar os elementos centrais que compõem a experiência rítmica de forma prática e contextualizada ao universo musical brasileiro. Para isso faremos uso do pandeiro e outros instrumentos percussivos como base para as discussões e para a implementação prática de software que permita visualizarmos o conteúdo musical em tempo real. Dentre os tópicos a serem discutidos encontra-se o conceito central de clave como referência que foi desenvolvido por diversos pesquisadores da área musical tais como Letieres Leite, Eduardo Gramani e Kofi Agawu.</li>
+  <li>Visualização:</li>
+  <li>Iremos propor uma representação original de uma célula rítmica que nos permitirá criar visualizações cíclicas ou lineares do conteúdo musical mantendo a sua complexidade e nuance inerentes ao sinal sonoro capturado em tempo real. Essa representação é composta por uma estrutura discreta finita sobre a qual proporemos uma distrubuição de probabilidades no intuito de capturar os desvios expressivos que o músico faz em relação a uma base-padrão tal qual a clave apresentada anteriormente.</li>
+</ul>
 
-li {
-}
+<h2>Referências</h2>
+<ul>
+  <li>Smith, J. O. - Mathematics of the discrete Fourier transform (DFT): with audio applications (2nd ed.). W3K Publishing, 2007. <a href="https://ccrma.stanford.edu/%7Ejos/mdft/mdft.html">https://ccrma.stanford.edu/%7Ejos/mdft/mdft.html</a></li>
+  <li>Lyons, R. G. - Understanding Digital Signal Processing (3rd ed.). Pearson Education, 2010. <a href="https://www.iro.umontreal.ca/~mignotte/IFT3205/Documents/UnderstandingDigitalSignalProcessing.pdf">https://www.iro.umontreal.ca/~mignotte/IFT3205/Documents/UnderstandingDigitalSignalProcessing.pdf</a></li>
+  <li>Scott, Guilherme - Universo percussivo baiano de Letieres Leite - educação musical afro-brasileira: possibilidades e movimentos. Salvador, UFBA, 2019.</li>
+  <li>K. Agawu, Representing African Music. Routledge, New York, 2003.</li>
+  <li>Ribeiro, Bianca – A rítmica de Gramani na confluência do ritmo sentido e medido. Florianópolis, UDESC, 2017.</li>
+  <li>Sioros, G. - "Polyrhythmic modelling of non-isochronous and microtiming patterns" in Proc. of the 24td Int. Society for Music Information Retrieval Conf., Milan, Italy, 2023.</li>
+  <li>Naveda, L., Gouyon, F., Guedes, C., &amp; Leman, M. - Multidimensional microtiming in Samba music. Proceedings of the 12th Brazilian Symposium on Computer Science, 2009.</li>
+  <li>Tymoczko, D. - A geometry of music: Harmony and counterpoint in the extended common practice. Oxford University Press, 2011.</li>
+  <li>Tymoczko, D. - Why topology? Journal of Mathematics and Music, 14(2), 114–169, 2020. <a href="https://doi.org/10.1080/17459737.2020.1799563">https://doi.org/10.1080/17459737.2020.1799563</a></li>
+</ul>
 
-p.footer {
-	color: gray ;
-	font-size: x-small ;
-	text-transform: lowercase ;
-}
+<h2>Organização</h2>
+<p>
+<a href="https://www.visgraf.impa.br/"><img src="visgraf.png" alt="Visgraf" width="125" style="margin-right: 3em;"></a>
+<a href="https://impa.br/"><img src="impa.png" alt="IMPA" width="125"></a>
+</p>
 
-:target {
-	border-left: solid #ccc 14px ;
-	margin-left: -20px ;
-	padding-left: 6px ;
-}
-</STYLE>
-</HEAD>
-
-<BODY>
-
-<P>
-<A HREF="https://impa.br/programas/escola-de-verao/"><IMG SRC="verao2027.jpg" ALT="Verão 2027" STYLE="border-radius: 24px ; max-width: 100% ; height: auto ;"></A>
-
-<H1>Música e Matemática:
-<BR>Uma abordagem prática visando a visualização do som</H1>
-
-<H2>Professores</H2>
-<UL CLASS="plain">
-<LI><A HREF="https://sergiokrakowski.com">Sergio Krakowski</A>
-</UL>
-
-<H2>Horário e local</H2>
-<LI> Quartas e Sextas de Janeiro e Fevereiro das 17:30h às 19h
-
-<H2>Programa</H2>
-<UL CLASS="plain">
-<LI>Introdução
-<LI>
-<LI> O curso visa apresentar o ferramental matemático que permite que possamos lidar com o
-sinal sonoro de forma ampla, desde o processo de digitalização até a modelagem de objetos
-musicais complexos. Nosso objetivo é poder abordar de forma prática diversos temas do universo
-musical com o intuito de criar visualizações gráficas em tempo real dos elementos apresentados.
-Pretendemos abordar inicialmente as questões inerentes ao ritmo e lidar com questões harmônicas e
-melódicas à posteriori.
-<LI>Processamento de Sinal:
-<LI> 
-<LI>Apresentaremos em linhas gerais a identidade de Euler, os sinais sinusoidais, a série de
-Fourier e a transformada de Fourier. Isso nos permitirá apresentar o Teorema de Nyquist que é
-fundamental para que possamos lidar com o sinal sonoro de forma digital. Iremos usar como
-referência o livro Mathematics of the Discrete Fourier Transform de Julius O. Smith III disponível
-de forma gratúita online em <A HREF="https://ccrma.stanford.edu/%7Ejos/mdft/mdft.html">CCRMA</A>
-<LI> Ritmo:
-<LI>
-<LI> Nosso foco será em apresentar os elementos centrais que compõem a experiência rítmica de
-forma prática e contextualizada ao universo musical brasileiro. Para isso faremos uso do pandeiro e
-outros instrumentos percussivos como base para as discussões e para a implementação prática de
-software que permita visualizarmos o conteúdo musical em tempo real. Dentre os tópicos a serem
-discutidos encontra-se o conceito central de clave como referência que foi desenvolvido por
-diversos pesquisadores da área musical tais como Letieres Leite, Eduardo Gramani e Kofi Agawu.
-<LI>Visualização:
-<LI>
-<LI> Iremos propor uma representação original de uma célula rítmica que nos permitirá criar
-visualizações cíclicas ou lineares do conteúdo musical mantendo a sua complexidade e nuance
-inerentes ao sinal sonoro capturado em tempo real. Essa representação é composta por uma
-estrutura discreta finita sobre a qual proporemos uma distrubuição de probabilidades no intuito decapturar os desvios expressivos que o músico faz em relação a uma base-padrão tal qual a clave
-apresentada anteriormente.
-<H2>Referências</H2>
-<UL>
-<LI>
-Smith, J. O. (2007) - Mathematics of the discrete Fourier transform (DFT): with audio applications (2nd
-ed.). W3K Publishing, 2007.
-<LI>
-Gomes–Velho (2003),
-<A HREF="https://ccrma.stanford.edu/%7Ejos/mdft/mdft.html">Mathematics of the discrete Fourier transform (DFT): with audio applications (2nd
-ed.). W3K Publishing</A>
-<LI>
-
-<H2>Organização</H2>
-<P>
-<A HREF="https://www.visgraf.impa.br/"><IMG SRC="visgraf.png" ALT="Visgraf" WIDTH=125 STYLE="margin-right: 3em"></A>
-<A HREF="https://impa.br/"><IMG SRC="impa.png" ALT="IMPA" WIDTH=125></A>
-
-<P CLASS="footer">
-Last update:
+<p class="footer">
+Last update:<br>
 Mon Nov 30 11:36:30 -03 2026
-</P>
+</p>
 
-</BODY>
-</HTML>
+</body>
+</html>
